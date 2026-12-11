@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Bubble and about windows permissions","local":true,"windows":["bubble","about"],"permissions":["core:default","core:window:allow-hide"]}}

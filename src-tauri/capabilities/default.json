@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Bubble and about windows permissions",
+  "windows": ["bubble", "about"],
+  "permissions": ["core:default", "core:window:allow-hide"]
+}
